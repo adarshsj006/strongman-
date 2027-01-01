@@ -11,16 +11,17 @@ A role-based web application for running a gym, built with **Django** and **Post
 
 
 | Login | Membership Plans |
-| ![Home](strongman-readme/screenshots/image.png) | ![Login](strongman-readme/screenshots/login.png) |
-| **Membership Plans** | **Training Sessions** |
-| ![Membership Plans](strongman-readme/screenshots/Screenshot%202027-01-01%20162055.png) | ![Training Sessions](strongman-readme/screenshots/Screenshot%202027-01-01%20162408.png) |
-| **Member Workout Plan** | **Trainer Dashboard** |
-| ![Member Workout Plan](strongman-readme/screenshots/Screenshot%202027-01-01%20182318.png) | ![Trainer Dashboard](strongman-readme/screenshots/Screenshot%202027-01-01%20163501.png) |
-| **Trainer Workout Plans** | **Admin Plan Management** |
-| ![Trainer Workout Plans](strongman-readme/screenshots/Screenshot%202027-01-01%20163325.png) | ![Admin Plan Management](strongman-readme/screenshots/Screenshot%202027-01-01%20182130.png) |
-| **Admin Exercise Library** | |
-| ![Exercise Library](strongman-readme/screenshots/Screenshot%202027-01-01%20163613.png) | |
-
+|---|---|
+| ![Login page](screenshots\image.png) | 
+![admin Membership plans](strongman-readme/screenshots/Screenshot%202027-01-01%20182130.png) |
+| **Training Sessions** 
+| **My Workout| 
+![User workout](screenshots/Screenshot%202027-01-01%20182318.png) |
+![User Membership plans](/screenshots/Screenshot%202027-01-01%20162055.png) |
+| **Training Sessions** | **My Workout Plan** |
+| ![Training sessions](screenshots/Screenshot%202027-01-01%20162408.png) | ![Workout plan](screenshots/Screenshot%202027-01-01%20163325.png) |
+| **Trainer Dashboard** | **Admin Exercise Library** |
+| ![Trainer dashboard](screenshots/Screenshot%202027-01-01%20163501.png) | ![Exercise library](screenshots/Screenshot%202027-01-01%20163613.png) |
 
 *Screenshots use sample data.*
 
@@ -117,4 +118,3 @@ A role-based web application for running a gym, built with **Django** and **Post
 ## 👤 Author
 
 **Adarsh Shanty**
-
