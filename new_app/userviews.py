@@ -660,7 +660,7 @@ def user_dashboard(request):
     for m in memberships:
         m.update_status()
 
-        m.days_left_value = m.days_left()
+        m.days_left_value = m.days_left
 
         if m.days_left_value is not None:
             m.show_warning = m.days_left_value <= m.plan.warning_days and m.days_left_value >= 0

@@ -36,6 +36,7 @@ def trainer_registration (request):
                 user1 = form1.save(commit=False)
                 user1.user = trainer
                 user1.save()
+                return redirect ('login')
 
 
         else:
@@ -86,12 +87,13 @@ def user_registration(request):
 
             if form1.is_valid() and login_form.is_valid():
                 trainer = login_form.save(commit=False)
-                trainer.is_manager = True
+                trainer.is_client = True
                 trainer.save()
 
                 user1 = form1.save(commit=False)
                 user1.user = trainer
                 user1.save()
+            return redirect('login')
 
 
         else:

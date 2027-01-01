@@ -6,6 +6,7 @@ from new_app.form import ScheduleForm, EditScheduleForm, ExerciseForm
 from new_app.models import Trainer, User, Schedule, MembershipPlan, Booking, Payment, CashPaymentRequest, WorkoutPlan, \
     Exercise, UserWorkout
 from .decorators import admin_required
+from django.db.models import Sum
 
 
 @admin_required
@@ -238,6 +239,8 @@ def admin_all_payments(request):
         'received_by_trainer',
         'received_by_admin'
     ).order_by('-initiated_at')
+    successful = payments.filter(status='success')
+    total_revenue = successful.aggregate(total=Sum('amount'))['total'] or 0
 
     return render(request, "admin/payment_list.html", {
         'payments': payments

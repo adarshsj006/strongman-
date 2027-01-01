@@ -632,7 +632,7 @@
                 </div>
                 <div class="stats-info">
                     <div class="stats-label">Total Revenue</div>
-                    <div class="stats-value">₹{{ payments|length|add:"000" }}</div>
+                    <div class="stats-value">₹{{ total_revenue }}</div>
                 </div>
             </div>
             <div class="stats-card">
@@ -641,7 +641,7 @@
                 </div>
                 <div class="stats-info">
                     <div class="stats-label">Successful</div>
-                    <div class="stats-value">{{ payments|length }}</div>
+                    <div class="stats-value">{{ successful_count }}</div>
                 </div>
             </div>
             <div class="stats-card">

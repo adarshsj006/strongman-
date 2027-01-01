@@ -328,7 +328,14 @@ def trainer_member_list(request):
         messages.error(request, "You are not authorized to view this page.")
         return redirect('profile')  # or another safe page
 
-    members = User.objects.all().order_by('first_name', 'last_name')
+    members = Login.objects.filter(
+        User__isnull=False, is_staff=False, Trainer__isnull=True
+    ).select_related('User').order_by('User__Name')
+
+    for m in members:
+        m.Name = m.User.Name
+        m.Email = m.User.Email
+        m.Phone_number = m.User.Phone_number
     return render(request, 'trainer/trainer_member_list.html', {'members': members})
 
 

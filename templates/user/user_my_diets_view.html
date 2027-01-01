@@ -1199,13 +1199,7 @@
                         {% endif %}
                     {% endif %}
 
-                    <!-- Back link -->
-                    <div class="back-link text-end">
-                        <a href="{% url 'user_schedule_list' %}" class="btn-back">
-                            <i class="bi bi-arrow-left"></i>
-                            Back to Schedules
-                        </a>
-                    </div>
+
                 </div>
             </div>
         </div>
@@ -1293,7 +1287,7 @@
         function contactTrainer() {
             showToast('Redirecting to trainer contact...', 'info');
             setTimeout(() => {
-                window.location.href = '{% url "user_schedule_list" %}';
+                window.location.href = '';
             }, 1500);
         }
 
