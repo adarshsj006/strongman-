@@ -13,7 +13,7 @@ A role-based web application for running a gym, built with **Django** and **Post
 | Login | Membership Plans |
 |---|---|
 | ![Login page](screenshots\image.png) | 
-![admin Membership plans](strongman-readme/screenshots/Screenshot%202027-01-01%20182130.png) |
+![admin Membership plans](screenshots/Screenshot%202027-01-01%20182130.png) |
 | **Training Sessions** 
 | **My Workout| 
 ![User workout](screenshots/Screenshot%202027-01-01%20182318.png) |
