@@ -12,16 +12,16 @@ A role-based web application for running a gym, built with **Django** and **Post
 
 | Login | Membership Plans |
 |---|---|
-| ![Login page](screenshots\image.png) | 
-![admin Membership plans](screenshots/Screenshot%202027-01-01%20182130.png) |
+| ![Login page](strongman-readme/screenshots/image.png) | 
+![admin Membership plans](strongman-readme/screenshots/Screenshot%202027-01-01%20182130.png) |
 | **Training Sessions** 
 | **My Workout| 
-![User workout](screenshots/Screenshot%202027-01-01%20182318.png) |
-![User Membership plans](/screenshots/Screenshot%202027-01-01%20162055.png) |
+![User workout](strongman-readme/screenshots/Screenshot%202027-01-01%20182318.png) |
+![User Membership plans](strongman-readme/screenshots/Screenshot%202027-01-01%20162055.png) |
 | **Training Sessions** | **My Workout Plan** |
-| ![Training sessions](screenshots/Screenshot%202027-01-01%20162408.png) | ![Workout plan](screenshots/Screenshot%202027-01-01%20163325.png) |
+| ![Training sessions](strongman-readme/screenshots/Screenshot%202027-01-01%20162408.png) | ![Workout plan](strongman-readme/screenshots/Screenshot%202027-01-01%20163325.png) |
 | **Trainer Dashboard** | **Admin Exercise Library** |
-| ![Trainer dashboard](screenshots/Screenshot%202027-01-01%20163501.png) | ![Exercise library](screenshots/Screenshot%202027-01-01%20163613.png) |
+| ![Trainer dashboard](strongman-readme/screenshots/Screenshot%202027-01-01%20163501.png) | ![Exercise library](strongman-readme/screenshots/Screenshot%202027-01-01%20163613.png) |
 
 *Screenshots use sample data.*
 
